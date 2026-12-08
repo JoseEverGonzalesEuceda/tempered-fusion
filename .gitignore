@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/probabilities/
+results/analysis/refit/
+figures/
+.ipynb_checkpoints/

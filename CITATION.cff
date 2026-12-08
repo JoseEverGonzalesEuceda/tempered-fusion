@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "tempered-fusion: code and data for Tempered fusion of correlated probabilistic classifiers"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/JoseEverGonzalesEuceda/tempered-fusion"
+authors:
+  - family-names: Gonzales
+    given-names: J. E.
+    affiliation: "Universidad Nacional Autónoma de Honduras"
+  - family-names: Conejero
+    given-names: J. A.
+    affiliation: "Universitat Politècnica de València"
+preferred-citation:
+  type: article
+  title: "Tempered fusion of correlated probabilistic classifiers: exact exponents, a taxonomy of combination rules, and calibration under distribution shift"
+  authors:
+    - family-names: Gonzales
+      given-names: J. E.
+    - family-names: Conejero
+      given-names: J. A.
+  journal: "Machine Learning with Applications"
+  year: 2027
